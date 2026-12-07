@@ -8,6 +8,8 @@ A Hubitat app that decides whether someone is home by combining selected:
 
 When rules indicate occupancy or vacancy, it sets your hub Location Mode to your configured **Home** or **Away** mode.
 
+There's a step-by-step recipe for what to run when the house goes Away on [Home Automation Cookbook](https://www.homeautomationcookbook.com/automation/daily-routines/away-mode.html).
+
 ## Install
 
 ### Hubitat Package Manager (HPM)

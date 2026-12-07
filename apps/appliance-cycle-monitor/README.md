@@ -10,6 +10,8 @@ Ready  →  Running  →  Finished  →  (door opens)  →  Ready
 
 No cloud, no special hardware on the appliance itself — just a power meter or a vibration sensor you already have.
 
+There's a step-by-step recipe for getting notified when the washer finishes on [Home Automation Cookbook](https://www.homeautomationcookbook.com/automation/appliances/washer-done-notification.html).
+
 ## How it works
 
 The app watches one **run-detection source** per appliance and flips the status accordingly:

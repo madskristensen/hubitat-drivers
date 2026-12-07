@@ -125,3 +125,4 @@ For advanced users or offline installations:
 - **Questions?** Visit the [Hubitat Community Forums](https://community.hubitat.com/)
 - **Issues?** Open a [GitHub issue](https://github.com/madskristensen/hubitat-drivers/issues)
 - **HPM Status:** Submitted to community master list (PR [#106](https://github.com/HubitatCommunity/hubitat-packagerepositories/pull/106))
+- **Recipes:** New to Hubitat? There's a step-by-step beginner's guide on [Home Automation Cookbook](https://www.homeautomationcookbook.com/articles/start-a-hubitat-smart-home.html).
