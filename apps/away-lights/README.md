@@ -4,6 +4,8 @@ Away Lights is a Hubitat app that simulates occupancy by automatically turning a
 
 The app turns the selected lights on together, optionally after a random delay. It does not rotate scenes or randomly toggle individual lights during the window. Always-on lights bypass the start delay.
 
+There's a step-by-step recipe for this pattern on [Home Automation Cookbook](https://www.homeautomationcookbook.com/automation/security/away-lights.html).
+
 ## Installation
 
 ### Via Hubitat Package Manager (recommended)
